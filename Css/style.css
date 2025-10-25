@@ -1,0 +1,171 @@
+body {
+    font-family: "PT Sans Caption", sans-serif;
+    color: #212529;
+}
+
+h1 {
+    font-family: "Pacifico", cursive;
+    color: #7c3030;
+    font-size: 50px;
+    line-height: 60px;
+    position: relative;
+}
+
+h1::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    left: 0;
+    bottom: 10px;
+    background-color: #ddbd89;
+    height: 25%;
+    z-index: -1;
+    transition: 0.5s;
+}
+
+h1:hover::before {
+    height: 50%;
+}
+
+h2 {
+    font-family: "Righteous", sans-serif;
+    font-size: 25px;
+    color: #1f6158;
+}
+
+
+label {
+    font-weight: 600;
+    color: #212529;
+    font-size: 16px;
+}
+
+::placeholder {
+    font-family: "PT Sans Caption", sans-serif;
+    font-size: 15px;
+    color: #777;
+}
+
+.form-control:focus {
+    border-color: #d99c39;
+    box-shadow: 0 0 0 0.25rem #fec26055;
+}
+
+.is-valid {
+    border-color: #198754 !important;
+}
+
+.is-invalid {
+    border-color: #dc3545 !important;
+}
+
+.submitbtn {
+    background-color: #d1512d;
+    color: #fff;
+    font-weight: 600;
+    transition: 0.3s;
+    border: none;
+}
+
+.submitbtn:hover {
+    background-color: #bb4120;
+    transform: scale(1.05);
+}
+
+.visitbtn {
+    background-color: #2db620;
+    color: #fff;
+    font-weight: 500;
+    border: none;
+    transition: 0.3s;
+}
+
+.visitbtn:hover {
+    background-color: #68a75b;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+.deletebtn {
+    background-color: #eb1d36;
+    color: #fff;
+    font-weight: 500;
+    border: none;
+    transition: 0.3s;
+}
+
+.deletebtn:hover {
+    background-color: #d30820;
+    color: #fff;
+    transform: scale(1.05);
+}
+
+
+table {
+    background-color: #f8f9fa;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+thead {
+    color: #352e28;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.tbodydesign {
+    font-size: 16px;
+    color: #212529;
+    font-weight: 500;
+}
+
+.warningtab {
+    background-color: #00000077;
+    z-index: 9999;
+}
+
+.warning {
+    background-color: #fff;
+    border-radius: 10px;
+    width: 500px;
+    height: auto;
+    font-family: "Bree Serif", serif;
+}
+
+.warning h2 {
+    color: #352e28;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.warning p {
+    font-size: 17px;
+}
+
+.colorcircles .roundedall {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+
+.circle1 {
+    background-color: #f15f5d;
+}
+
+.circle2 {
+    background-color: #febe2e;
+}
+
+.circle3 {
+    background-color: #4db748;
+}
+
+::selection {
+    background-color: #ddbd89;
+    color: #352e28;
+}
+
+.mark-box {
+    border: dotted #212529;
+    border-width: 2px 0px;
+}

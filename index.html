@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark</title>
+
+    <!--^favicon-->
+    <link rel="shortcut icon" href="./icona/icon.jfif" type="image/x-icon">
+
+    <!--^font Awesome-->
+    <link rel="stylesheet" href="./Css/all.css">
+
+    <!--^bootstrap-->
+    <link rel="stylesheet" href="./Css/bootstrap.min.css">
+
+    <!--^css-->
+    <link rel="stylesheet" href="./Css/style.css">
+
+    <!--^fonts-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap"
+        rel="stylesheet">
+</head>
+
+<body style="background-color: beige">
+    <div class="d-none" id="warningtab">
+        <div class="warningtab position-absolute start-0 top-0 w-100 h-100 d-flex justify-content-center align-items-center"
+            style="background-color: #00000077;">
+            <div class="warning p-4 shadow">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <div class="colorcircles d-flex">
+                        <div class="circle1 roundedall me-2"></div>
+                        <div class="circle2 roundedall me-2"></div>
+                        <div class="circle3 roundedall me-2"></div>
+                    </div>
+                    <button onclick="closingtab()" class="btn border-0" id="closetab">
+                        <i class="fa-solid fa-xmark fs-3"></i>
+                    </button>
+                </div>
+                <h2 class="changefont pb-2"> Site Name or Url is not valid, Please follow the rules below :</h2>
+                <p class="p-2 m-0"><i class="fa-regular fa-circle-right me-2" style="color: #bb4120;"></i>Site name must
+                    contain at least 3 characters</p>
+                <p class="p-2 m-0"><i class="fa-regular fa-circle-right me-2" style="color: #bb4120;"></i>Site URL must
+                    be a valid one</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container d-flex flex-column justify-content-center align-items-center position-relative">
+        <h1 class="mt-5 py-2">Bookmarker</h1>
+
+        <div class="bookmarkdesign mark-box w-100 p-3 py-4 mt-5 d-flex flex-column justify-content-center gap-4">
+            <h2 class="text-center"><i class="fa-solid fa-bookmark"></i> Bookmark your favorite sites <i
+                    class="fa-solid fa-bookmark"></i></h2>
+
+            <div>
+                <label for="bookmarkName"><i class="fa-solid fa-book-bookmark"></i> Site Name</label>
+                <div class="input-group">
+                    <input type="text" class="form-control" placeholder="Bookmark Name" id="bookmarkName">
+                    <span class="fw-bolder fs-4 ms-2 m-auto" style="color: red;" id="checkbook">*</span>
+                </div>
+            </div>
+
+            <div>
+                <label for="websiteURL"><i class="fa-solid fa-link"></i> Site URL</label>
+                <div class="input-group">
+                    <input type="url" class="form-control" placeholder="Website URL" id="websiteURL">
+                    <span class="fw-bolder fs-4 ms-2 m-auto" style="color: red;" id="checkURL">*</span>
+                </div>
+            </div>
+
+            <button class="btn submitbtn mx-auto px-5" id="submitBtn" onclick="addbookmark()">Submit</button>
+        </div>
+
+        <table class="w-100 mt-4 mb-5 text-center" style="background-color: #F8F9FA;">
+            <thead>
+                <tr class="border-bottom">
+                    <td class="p-2 theaddesign text-capitalize">index</td>
+                    <td class="p-2 theaddesign text-capitalize">Website Name</td>
+                    <td class="p-2 theaddesign text-capitalize">Visit</td>
+                    <td class="p-2 theaddesign text-capitalize">Delete</td>
+                </tr>
+            </thead>
+            <tbody id="insertbook"></tbody>
+        </table>
+    </div>
+
+    <!--^js-->
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <script src="./JS/index.js"></script>
+</body>
+
+</html>
